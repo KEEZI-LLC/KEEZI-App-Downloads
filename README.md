@@ -10,8 +10,8 @@ See which key to play next, right above your fingers. KEEZI adds a strip of colo
 
 Start practicing on your MIDI piano today with falling notes or sheet music. You can add the light-up experience anytime.
 
-- **[Download for Windows](https://github.com/KEEZI-LLC/KEEZI-App-Downloads/releases/latest/download/KEEZI-Windows-Setup.exe)** · For 64-bit Windows PCs (x64). Open the downloaded installer and follow the prompts.
-- **[Download for Mac](https://github.com/KEEZI-LLC/KEEZI-App-Downloads/releases/latest/download/KEEZI-Mac.dmg)** · For Intel and Apple silicon Macs. Open the download and drag KEEZI into Applications.
+- **[Download for Windows](https://github.com/KEEZI-LLC/KEEZI-App-Downloads/releases/download/v1.0.0/KEEZI-Windows-Setup.exe)** · For 64-bit Windows PCs (x64). Open the downloaded installer and follow the prompts.
+- **[Download for Mac](https://github.com/KEEZI-LLC/KEEZI-App-Downloads/releases/download/v1.0.0/KEEZI-Mac.dmg)** · For Intel and Apple silicon Macs. Open the download and drag KEEZI into Applications.
 
 ## Play your first song
 
